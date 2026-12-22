@@ -2,56 +2,48 @@
 
 ## The visit
 
-Place: Parvez's workshop, walking distance from my home
-Date and time: 22 December 2026, from around 11 am to just after 11:47 am, when I took the second photo
+I went to Parvez's workshop on 22 December 2026. It is walking distance from my home. I got there around 11 am and left just after 11:47, when I took the second photo.
 
-I saw the workers working on various machines. The workshop has 3 machines of each type.
+Workers were on different machines when I walked in. The workshop has 3 machines of each type. I counted 7 workers in total. Only 3 are in my photos because the others were resting.
 
-Photos (the date and time are visible on both):
+At 11:12 am, two workers, each at his own machine. The long metal bars are on the floor.
 
 ![Workshop at 11:12 am](photos/workshop-1112.png)
 
+At 11:47 am, three workers at three machines. The wall clock shows about 11:45.
+
 ![Workshop at 11:47 am](photos/workshop-1147.png)
 
-- photos/workshop-1112.png, taken at 11:12 am: two workers, each at his own machine, with long metal bars on the floor.
-- photos/workshop-1147.png, taken at 11:47 am: three workers at three machines.
+## Talking to Parvez
 
-## The conversation
+Parvez is my uncle and he owns the workshop. These are the three main things he told me, in my words:
 
-Person: Parvez, my uncle, owner of the workshop
+1. They find it hard to track parts. The count has gone wrong many times because of human error.
+2. People fall sick and machines go out often, so he can't work out a proper delivery date with buffer days. Customers have gotten angry with him many times.
+3. He would love to know what he has to finish by the end of each day. It would make tracking easier.
 
-Three things he said (in my words, from our conversation):
+What surprised me was how much his workers depend on him to remember things. While I was there, 2 workers came and asked him how many nuts were done and how many more were needed. The same thing happened with one pipe order. He had to answer from memory.
 
-1. They often find it difficult to track parts. There have been mistakes many times in counting the parts (human error).
-2. People fall sick and machines go out often, so he is not able to work out a proper approximate delivery date with buffer days. Customers have gotten angry many times.
-3. He would love to know the day-end goals he is supposed to achieve, as it makes tracking things easier.
+I also asked him about the late order of 2,500 nuts and bolts (order 14). The worker who makes bolts called on the morning of 18 November. He had an emergency and would be on leave till the 27th. He was the only one making bolts then, and there was no time to find a backup, so Parvez finished the order himself. Half of it was nuts and half was bolts. Now he has 2 people who make bolts.
 
-What surprised me: his workers depend on him too much to remember stuff. 2 workers came up in front of me and asked him how many nuts were done and how many more were needed. The same happened with one pipe order. Parvez had to recollect the numbers from memory.
+Some smaller things he told me:
 
-Other things he told me:
-
-- The worker who went to his village makes bolts. He called on the morning of 18 November to say he would be on leave till the 27th, because of an emergency.
-- He had to complete that worker's order himself, since there was no time to find a backup.
-- At that time only one worker made bolts. Now there are 2.
-- The 9-hour day includes 1.5 hours of breaks.
-- Orders 19, 20 and 21 had not been counted again when I asked, so the figures in data.csv are the latest.
+- One bolt worker runs all 3 bolt machines by himself.
+- The day is 9 hours, and 1.5 of those are breaks.
+- Nobody had counted orders 19, 20 and 21 again when I asked, so data.csv has the latest numbers.
 
 ## The data
 
-data.csv has 21 orders, from 1 October to 17 December 2026. I asked Parvez to put his orders in a sheet and give it to me, so he typed the entries, not me. I got the sheet on 22 December.
+data.csv has 21 orders, from 1 October to 17 December 2026. I asked Parvez to put his orders in a sheet for me. He typed them, I didn't. I got the sheet on 22 December.
 
-What I changed: I removed a junk heading row and a calculated "Worker-days needed" column. I left the spellings, date styles and blanks as he gave them.
+I removed a junk heading row and a calculated column called "Worker-days needed". The spellings, date styles and blanks are how he gave them.
 
-Known problems:
+Order 7 has no promised date. Order 10 (7 November) is listed before order 11 (4 November). I think he made a mistake while typing, but I haven't checked it against his book.
 
-- Order 10 (7 November) comes before order 11 (4 November). I think this is a mistake Parvez made while typing. I also went through his book but could not figure out the issue as the book he keeps is not properly ordered. It has random stuff wirtten everywhere. 
-- Order 7 has no promised date.
-- Order 14 is nuts and bolts together. Half were nuts and half were bolts.
+## What I checked, and what I didn't
 
-## What I did myself
+I watched how the workers depend on each other. They kept asking each other for counts and what had to be done next. I also went through what could go wrong with a delivery. Parvez doesn't calculate any of that properly before he gives a customer a fixed date.
 
-- I counted the total number of workers myself: 7. The photos show only 3 because the others were resting at that time.
-- I saw how they work and how they are dependent on each other. They kept asking each other for counts and to check what has to be done.
-- I worked out what all could go wrong in their deliveries. All of that is not calculated properly before he gives a fixed delivery date.
-- I compared the sheet with his order book.
-- I timed 5 pieces.
+The first version of my tool gave dates for his old bolt orders that were far too late. I asked him why, and that is how I found out about one worker running all 3 bolt machines.
+
+I have compared the sheet with his order book. I have not timed any pieces so the times in the tool are his estimates.
