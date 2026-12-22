@@ -1,0 +1,22 @@
+Sr. No.,Order Date,Product,Order Quantity,Delivery Date,Delivery Status,Remarks
+1,01/10/2026,Washers,"10,913",12/10/2026,Delivered 12/10/2026,
+2,01/10/2026,pipe,"3,350",10/10/2026,Delivered,ok
+3,05/10/2026,Bolts,"2,984",17/10/2026,Delivered 16/10/2026,1 day early
+4,08/10/2026,nuts,"4,988",21/10/2026,del. 21/10,
+5,13/10/2026,Washers,"9,400",21/10/2026,Delivered 22/10/2026,material came late
+6,17/10/2026,Bolts,"2,572",26/10/2026,DONE 26/10,
+7,22/10/2026,Pipe,"3,955",,Delivered 03/11/2026,delivery date not written; recd 3/11
+8,23/10/2026,Nuts,"5,700",03/11/2026,Delivered 05/11/2026,m/c problem
+9,27/10/2026,washer,"12,985",09/11/2026,delivered 9/11,
+10,07/11/2026,Pipes,"2,777",13/11/2026,Delivered 14/11/2026,light gone
+11,04/11/2026,bolts,"3,350",16/11,Delivered 14/11/2026,sent early
+12,12/11/2026,Nut,"4,442",20/11/2026,Delivered 20/11/2026,
+13,16/11/2026,Washers,"8,350",21/11/2026,Done,ok
+14,17/11/2026,Nuts+Bolts,"2,500",28/11/2026,Delivered 03/12/2026,"worker went to village, 5 days late"
+15,21/11,Nuts,"5,000",04/12/2026,Delivered 05/12/2026,1 man short
+16,23/11/2026,washers,"10,360",05/12/2026,"Delivered in 2 lots: 3/12, 5/12",
+17,27/11/2026,Pipes,"3,188",10/12/2026,Delivered 08/12/2026,2 days early
+18,07/12/2026,BOLT,"3,800",17/12/2026,Delivered 17/12/2026,"customer changed qty, was 4000"
+19,09/12/2026,Washers,"11,990",21/12/2026,"11,760 sent","bal 230, due yesterday"
+20,10/12/2026,nuts,"5,965",24/12/2026,approx 4500,
+21,17/12/2026,Pipes,"3,900",25/12/2026,1370,running
